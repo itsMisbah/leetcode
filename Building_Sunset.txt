@@ -1,0 +1,16 @@
+#  Buildings & Sunlight, Input:  [3, 1, 4, 2, 5]
+# Output: 3 
+
+def count_sunlit_buildings(heights):
+    count = 0
+    prev = 0
+    for i in heights:
+        if i > prev:
+            count += 1
+            prev = i
+        
+    return count
+    
+print(count_sunlit_buildings([3, 1, 4, 2, 5, 6, 1]))   
+            
+        

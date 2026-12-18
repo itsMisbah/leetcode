@@ -1,0 +1,13 @@
+# Bit Manipulation / Binary (Easy), 
+# 13 in binary = 1101 → three 1s
+
+def count_ones(n):
+    num = 0
+    while n > 0:
+        num += n % 2
+        n = n // 2
+    return num
+    
+print(count_ones(13))   
+            
+        

@@ -1,0 +1,1 @@
+there will be 1 to 4 numbers each will be n time, and time complexity must b n.
